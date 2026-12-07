@@ -66,6 +66,10 @@ td:first-child{font-weight:600;white-space:nowrap}
 .dl strong{display:block;font-family:var(--head);font-size:19px;margin-bottom:4px}
 .dl span{opacity:.85;font-size:15px}
 .dl a:hover{background:var(--azul)}
+.vt{font-family:var(--head);font-size:20px;margin:28px 0 12px}
+.pdf{display:block;width:100%;height:80vh;min-height:520px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.open{margin:10px 0 0;font-size:15px}
+.open a{color:var(--azul)}
 footer{background:var(--vino);color:#fff;text-align:center;padding:44px 20px}
 footer p{margin:0;font-family:var(--head);font-weight:700;font-size:clamp(20px,4vw,28px)}
 footer small{display:block;margin-top:10px;opacity:.9;font-size:15px}
@@ -79,7 +83,7 @@ footer small{display:block;margin-top:10px;opacity:.9;font-size:15px}
   <a href="#equipo">Equipo</a>
   <a href="#cronograma">Cronograma</a>
   <a href="#resultados">Resultados 2026</a>
-  <a href="#descargas">Descargas</a>
+  <a href="#documentos">Documentos</a>
 </nav>
 
 <header class="hero">
@@ -173,14 +177,18 @@ footer small{display:block;margin-top:10px;opacity:.9;font-size:15px}
   </div>
 </section>
 
-<section id="descargas">
+<section id="documentos">
   <div class="wrap">
     <h2>Documentos completos</h2>
-    <p class="lead">Descarga el detalle del plan y el informe con fotos.</p>
-    <div class="dl">
-      <a href="plan-de-gestion.pdf" download><strong>Plan de gestión 2027</strong><span>PDF con visión, pilares, equipo y cronograma</span></a>
-      <a href="resultados-2026.pdf" download><strong>Resultados 2026</strong><span>PDF con las fotos y el detalle de cada logro</span></a>
-    </div>
+    <p class="lead">Léelos aquí mismo. Si no se ven bien en tu celular, ábrelos en una pestaña nueva.</p>
+
+    <h3 class="vt">Plan de gobierno 2027</h3>
+    <iframe class="pdf" src="plan_de_gobierno.pdf" title="Plan de gobierno 2027"></iframe>
+    <p class="open"><a href="plan_de_gobierno.pdf" target="_blank" rel="noopener">Abrir el plan en una pestaña nueva</a></p>
+
+    <h3 class="vt">Resultados 2026</h3>
+    <iframe class="pdf" src="resultados%202026.pdf" title="Resultados 2026"></iframe>
+    <p class="open"><a href="resultados%202026.pdf" target="_blank" rel="noopener">Abrir los resultados en una pestaña nueva</a></p>
   </div>
 </section>
 
