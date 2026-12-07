@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Santiago Suárez · Plan de gestión RAS UD 2027</title>
+<meta name="description" content="Plan de gestión y resultados 2026 del Capítulo RAS de la Universidad Distrital. De la imaginación al podio, en equipo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#00629b; --azul-osc:#063a5e; --vino:#862633; --oro:#ffd23f;
+  --bg:#f3f7fb; --card:#ffffff; --ink:#14212b; --ink2:#4a5a68; --line:#d5dfe8;
+  --head:'Sora',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --body:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0b1722; --card:#112535; --ink:#eaf1f7; --ink2:#a9bac8; --line:#244056; --azul:#2c8fd0; --vino:#b94456; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:var(--azul-osc);display:flex;gap:4px;justify-content:center;flex-wrap:wrap;padding:10px 12px}
+nav a{color:#fff;text-decoration:none;font-size:15px;padding:6px 14px;border-radius:999px}
+nav a:hover{background:rgba(255,255,255,.14)}
+.hero{background:var(--azul);color:#fff;padding:72px 20px 80px}
+.wrap{max-width:900px;margin:0 auto}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(34px,7vw,64px);line-height:1.08;margin:0 0 28px;max-width:14em}
+.hero p{margin:0 0 6px;font-size:19px}
+.hero .quien{font-family:var(--head);font-weight:600;font-size:22px}
+.hero .rol{opacity:.9}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;text-decoration:none;font-family:var(--head);font-weight:600;font-size:15px;padding:12px 22px;border-radius:999px;border:2px solid var(--oro)}
+.btn.p{background:var(--oro);color:#2a2000}
+.btn.s{color:#fff}
+.btn:hover{filter:brightness(1.08)}
+section{padding:60px 20px}
+section h2{font-family:var(--head);font-weight:700;font-size:clamp(26px,4.5vw,36px);margin:0 0 8px;line-height:1.2}
+.lead{color:var(--ink2);margin:0 0 32px;max-width:40em}
+.pills{display:grid;gap:22px 28px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.pill{display:inline-block;background:var(--vino);color:#fff;font-family:var(--head);font-weight:600;font-size:17px;padding:8px 22px;border-radius:999px 999px 999px 8px;margin-bottom:8px}
+.pills p{margin:0;color:var(--ink2);font-size:16px}
+.alt{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--azul-osc);color:#fff;font-family:var(--head);font-weight:600;font-size:15px}
+td:first-child{font-weight:600;white-space:nowrap}
+.time{display:grid;gap:0;border-left:3px solid var(--azul);margin-left:6px}
+.time div{padding:0 0 26px 24px;position:relative}
+.time div::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--oro);border:3px solid var(--azul)}
+.time h3{font-family:var(--head);font-size:18px;margin:0 0 2px}
+.time p{margin:0;color:var(--ink2);font-size:16px}
+.res{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-family:var(--head);font-size:18px;margin:0 0 10px;color:var(--azul)}
+.card ul{margin:0;padding-left:20px;color:var(--ink2);font-size:16px}
+.card li+li{margin-top:6px}
+.card p{margin:0;color:var(--ink2);font-size:16px}
+.dl{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.dl a{display:block;text-decoration:none;background:var(--azul-osc);color:#fff;border-radius:12px;padding:22px}
+.dl strong{display:block;font-family:var(--head);font-size:19px;margin-bottom:4px}
+.dl span{opacity:.85;font-size:15px}
+.dl a:hover{background:var(--azul)}
+footer{background:var(--vino);color:#fff;text-align:center;padding:44px 20px}
+footer p{margin:0;font-family:var(--head);font-weight:700;font-size:clamp(20px,4vw,28px)}
+footer small{display:block;margin-top:10px;opacity:.9;font-size:15px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Secciones">
+  <a href="#plan">Plan 2027</a>
+  <a href="#equipo">Equipo</a>
+  <a href="#cronograma">Cronograma</a>
+  <a href="#resultados">Resultados 2026</a>
+  <a href="#descargas">Descargas</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>De la imaginación al podio, en equipo.</h1>
+    <p class="quien">Santiago Suárez Florez</p>
+    <p class="rol">Candidato a la presidencia del Capítulo RAS UD 2027</p>
+    <p class="rol">Voluntario 2025 · Secretario 2026-1 · Vicepresidente 2026-3</p>
+    <div class="btns">
+      <a class="btn p" href="#plan">Ver el plan</a>
+      <a class="btn s" href="#resultados">Ver los resultados 2026</a>
+    </div>
+  </div>
+</header>
+
+<section id="plan">
+  <div class="wrap">
+    <h2>Lo que proponemos</h2>
+    <p class="lead">Damos continuidad a los proyectos de este año y los llevamos más lejos. Queremos que cada miembro tenga siempre un proyecto y materiales con los cuales trabajar, y que el interés se mantenga durante todo el año.</p>
+    <div class="pills">
+      <div><span class="pill">Proyectos</span><p>Un proyecto y materiales para cada miembro activo desde el primer mes.</p></div>
+      <div><span class="pill">Aprende</span><p>Talleres de ROS 2, gemelos digitales, lenguajes de programación y simulación, sin necesidad de hardware.</p></div>
+      <div><span class="pill">Compite</span><p>Torneos locales de Sumo, simuladores de drones y RoboRacer.</p></div>
+      <div><span class="pill">Salidas</span><p>Salidas de campo con Microsoft, Claude Colombia y SAC Team.</p></div>
+      <div><span class="pill">Recursos</span><p>Solicitar fondos con los Chapter Initiative Grants para hardware abierto.</p></div>
+      <div><span class="pill">Alianzas</span><p>Drones y recursos de GITUD, el semillero de investigación y LAMIC, además de trabajo conjunto con la rama hermana de la Facultad Tecnológica.</p></div>
+      <div><span class="pill">Repositorios</span><p>Todo lo realizado se subirá a repositorios conjuntos de GitHub, con informe trimestral de avances.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="equipo" class="alt">
+  <div class="wrap">
+    <h2>Equipo de trabajo</h2>
+    <p class="lead">Roles definidos para que cada miembro tenga siempre a quién acudir y los proyectos no dependan de una sola persona.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Cargo</th><th>Integrante</th><th>Responsabilidades</th></tr></thead>
+        <tbody>
+          <tr><td>Presidente</td><td>Santiago Suárez Florez</td><td>Dirección general, representación ante IEEE y la universidad, y seguimiento del plan anual.</td></tr>
+          <tr><td>Vicepresidente</td><td>Helmut Chaparro</td><td>Coordinación de proyectos y escuderías, y apoyo a la presidencia.</td></tr>
+          <tr><td>Tesorera</td><td>Paula Andrea Bautista</td><td>Gestión de recursos, postulación a los Chapter Initiative Grants y control de compras.</td></tr>
+          <tr><td>Secretario</td><td>Martin Merchan</td><td>Actas, comunicaciones, convocatorias e informes trimestrales.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="cronograma">
+  <div class="wrap">
+    <h2>Cronograma de 12 meses</h2>
+    <p class="lead">Cuatro trimestres alineados con los semestres académicos.</p>
+    <div class="time">
+      <div><h3>Primer trimestre: cimientos</h3><p>Retomar y ordenar los proyectos actuales, reclutar miembros, taller de ROS 2 y simulación, y gestionar la financiación.</p></div>
+      <div><h3>Segundo trimestre: especialización</h3><p>Compra y armado del hardware, primeros prototipos y participación en un evento local.</p></div>
+      <div><h3>Tercer trimestre: competencia y campo</h3><p>Competencia nacional, talleres de drones y salidas de campo.</p></div>
+      <div><h3>Cuarto trimestre: proyección</h3><p>Balance de resultados, repositorio público y plan hacia competencias internacionales como IROS e ICRA.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="resultados" class="alt">
+  <div class="wrap">
+    <h2>Resultados 2026</h2>
+    <p class="lead">Lo que hicimos en un año de trabajo del capítulo.</p>
+    <div class="res">
+      <div class="card"><h3>Hardware</h3><ul>
+        <li>Construimos 2 robots sumo impresos en 3D, en fase final de montaje.</li>
+        <li>El grupo de investigación GITUD nos concedió un dron profesional para investigación y formación en vehículos aéreos no tripulados.</li></ul></div>
+      <div class="card"><h3>Software</h3><ul>
+        <li>ROS 2 con Gazebo.</li>
+        <li>Planeación y monitoreo de vuelo de uno o varios drones con ArduPilot.</li>
+        <li>Diseño CAD en Fusion 360, validación mecánica en Ansys e impresión con Cura u OrcaSlicer.</li>
+        <li>Talleres de Linux y de lenguajes de programación (C++, Python, MicroPython y Rust).</li>
+        <li>Diseño de PCB con Altium y EasyEDA, con certificación profesional de Altium.</li></ul></div>
+      <div class="card"><h3>Salidas de campo</h3><ul>
+        <li>Microsoft Leads.</li>
+        <li>Physical AI by Claude Colombia.</li>
+        <li>Virtual Dev Show de Microsoft.</li>
+        <li>Lead Aspire 2026.</li></ul></div>
+      <div class="card"><h3>Becas</h3><p>La beca más importante del periodo fue un apoyo de viaje (travel support) para nuestra tesorera, Paula Bautista, para asistir a ICRA 2026 en Viena.</p></div>
+      <div class="card"><h3>Investigación</h3><ul>
+        <li>Drones: artículos en desarrollo sobre comunicación efectiva y precisa de enjambre, gemelos digitales en tiempo real y agro robótica.</li>
+        <li>Prótesis: desarrollo del modelo 3 y de un sistema de captura de señales electromiográficas con mallas mioeléctricas, con algoritmos para mejorar la precisión y validación CAD, pensado para ser accesible.</li>
+        <li>Software: framework agéntico para microcontroladores, desde Arduino hasta PLC.</li></ul></div>
+      <div class="card"><h3>Eventos y presencia local</h3><ul>
+        <li>Introducción a Linux, nuestro evento más importante del año, realizado en la sala Kirman.</li>
+        <li>Participación en el encuentro de la Zona Centro 2026.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="descargas">
+  <div class="wrap">
+    <h2>Documentos completos</h2>
+    <p class="lead">Descarga el detalle del plan y el informe con fotos.</p>
+    <div class="dl">
+      <a href="plan-de-gestion.pdf" download><strong>Plan de gestión 2027</strong><span>PDF con visión, pilares, equipo y cronograma</span></a>
+      <a href="resultados-2026.pdf" download><strong>Resultados 2026</strong><span>PDF con las fotos y el detalle de cada logro</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>De la imaginación al podio, en equipo.</p>
+  <small>Santiago Suárez Florez · Capítulo RAS · Universidad Distrital Francisco José de Caldas</small>
+</footer>
+
+</body>
+</html>
